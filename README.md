@@ -10,9 +10,8 @@ Paper: `paper.pdf`. Presentation: [recording file or link, e.g. `recording.mp4` 
 
 ## Setup
 
-    pip install -r requirements.txt
-
-Python 3.12. No API keys are needed.
+Python 3.12 is required: the package versions in `requirements.txt` are not
+available for older interpreters (for example Python 3.9). No API keys are needed.
 
 ## How to run (in this order)
 
@@ -35,8 +34,9 @@ Each notebook runs from top to bottom in a fresh kernel. Shared code is in
 The four notebooks together take about 1 minute on an Apple M1 laptop
 (without the download in step 1). A download from scratch depends on the network and
 takes several minutes. No resource beyond a standard laptop or the course workspace
-is needed. I re-ran the pipeline locally in an environment installed from
-`requirements.txt`;
+is needed. I re-ran the whole pipeline from a fresh clone of the repository, in a clean
+Python 3.12 environment installed from `requirements.txt`, on an Apple M1 laptop
+(about 1 minute in total). I did not run it on Nuvolos.
 
 ## Data
 
