@@ -48,3 +48,5 @@ Cleaning steps are described in the paper (Section 4).
 
 Generative AI (Claude, Anthropic) and course material were used; see Appendix A of
 the paper. Course material is identified by comments in the code where it is used.
+
+Paper: `paper.pdf`. Presentation: <https://drive.google.com/file/d/18yFCL8-SSQB2j2fv3VdbIjMllZ9Ad8ed/view?usp=sharing> (about 15 minutes; no login required).
